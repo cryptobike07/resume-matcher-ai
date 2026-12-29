@@ -1,0 +1,60 @@
+{"job_id":"JOB-0001","title":"Full Stack Developer","required_skills":["Data Analysis","React","Project Management"],"preferred_skills":["python ","Java","AWS"],"created_at":"2025-02-15T02:13:28Z"}
+{"job_id":"JOB-0002","title":"AI Engineer","required_skills":["NodeJS","Git"],"preferred_skills":["python "],"created_at":"2025-06-03T00:09:45Z"}
+{"job_id":"JOB-0003","title":"Frontend Developer","required_skills":["NodeJS","Data Analysis","python ","Python","Communication"],"preferred_skills":["Git","JavaScript","Machine Learning"],"created_at":"2025-03-30T05:25:12Z"}
+{"job_id":"JOB-0004","title":"Machine Learning Engineer","required_skills":["Node.js","Power BI","FastAPI","Machine Learning","SQL"],"preferred_skills":["PostgreSQL"],"created_at":"2025-05-22T23:15:45Z"}
+{"job_id":"JOB-0005","title":"Machine Learning Engineer","required_skills":["Machine Learning","NodeJS","Python","React","Data Analysis"],"preferred_skills":["Excel","TensorFlow","Node.js"],"created_at":"2025-04-29T15:15:15Z"}
+{"job_id":"JOB-0006","title":"Data Scientist","required_skills":["Git","Power BI","React","Java","AWS"],"preferred_skills":["python ","JavaScript","Communication"],"created_at":"2025-03-04T20:05:35Z"}
+{"job_id":"JOB-0007","title":"Frontend Developer","required_skills":["Python","Machine Learning","AWS"],"preferred_skills":["TensorFlow"],"created_at":"2025-03-06T00:09:54Z"}
+{"job_id":"JOB-0008","title":"Python Developer","required_skills":["Communication","Project Management","Python","Machine Learning"],"preferred_skills":["Git","TensorFlow","Node.js"],"created_at":"2025-05-10T16:06:31Z"}
+{"job_id":"JOB-0009","title":"Business Intelligence Analyst","required_skills":["FastAPI","Data Analysis"],"preferred_skills":["Git"],"created_at":"2025-06-29T05:59:08Z"}
+{"job_id":"JOB-0010","title":"Data Scientist","required_skills":["JavaScript","Data Analysis","Docker","PostgreSQL"],"preferred_skills":["NodeJS"],"created_at":"2025-01-30T17:53:47Z"}
+{"job_id":"JOB-0011","title":"Full Stack Developer","required_skills":["Project Management","Docker","Git","Excel","SQL"],"preferred_skills":["AWS"],"created_at":"2025-06-19T13:06:15Z"}
+{"job_id":"JOB-0012","title":"Python Developer","required_skills":["Power BI","FastAPI"],"preferred_skills":["Docker","Java","JavaScript"],"created_at":"2025-06-10T22:22:01Z"}
+{"job_id":"JOB-0013","title":"Business Intelligence Analyst","required_skills":["Communication","TensorFlow","Node.js"],"preferred_skills":["Docker"],"created_at":"2025-03-27T19:07:34Z"}
+{"job_id":"JOB-0014","title":"Data Scientist","required_skills":["SQL","Communication"],"preferred_skills":["Java","TensorFlow"],"created_at":"2025-06-07T00:46:41Z"}
+{"job_id":"JOB-0015","title":"Business Intelligence Analyst","required_skills":["FastAPI","Node.js"],"preferred_skills":["Excel","Power BI","python "],"created_at":"2025-03-31T18:50:20Z"}
+{"job_id":"JOB-0016","title":"Python Developer","required_skills":["Python","AWS","Machine Learning","Project Management"],"preferred_skills":["PostgreSQL","Docker","Java"],"created_at":"2025-03-24T06:34:22Z"}
+{"job_id":"JOB-0017","title":"AI Engineer","required_skills":["Java","TensorFlow","python ","Project Management"],"preferred_skills":["JavaScript","SQL"],"created_at":"2025-02-04T22:46:25Z"}
+{"job_id":"JOB-0018","title":"Data Analyst","required_skills":["Git","Docker","AWS"],"preferred_skills":["Excel","Project Management"],"created_at":"2025-05-13T13:45:14Z"}
+{"job_id":"JOB-0019","title":"Backend Developer","required_skills":["Docker","JavaScript","NodeJS"],"preferred_skills":["Excel","SQL","FastAPI"],"created_at":"2025-06-12T02:33:02Z"}
+{"job_id":"JOB-0020","title":"Business Intelligence Analyst","required_skills":["Python","Data Analysis"],"preferred_skills":["Project Management","Excel"],"created_at":"2025-03-15T15:33:23Z"}
+{"job_id":"JOB-0021","title":"Backend Developer","required_skills":["PostgreSQL","FastAPI","Docker"],"preferred_skills":["Data Analysis"],"created_at":"2025-06-19T22:45:56Z"}
+{"job_id":"JOB-0022","title":"Data Analyst","required_skills":["python ","Git"],"preferred_skills":["Python","Machine Learning","PostgreSQL"],"created_at":"2025-01-20T14:12:45Z"}
+{"job_id":"JOB-0023","title":"AI Engineer","required_skills":["FastAPI","python "],"preferred_skills":["Java"],"created_at":"2025-03-27T05:42:53Z"}
+{"job_id":"JOB-0024","title":"Frontend Developer","required_skills":["TensorFlow","SQL","python "],"preferred_skills":["Project Management"],"created_at":"2025-02-15T11:16:18Z"}
+{"job_id":"JOB-0025","title":"AI Engineer","required_skills":["Communication","React","PostgreSQL","Data Analysis"],"preferred_skills":["Machine Learning"],"created_at":"2025-02-28T08:26:09Z"}
+{"job_id":"JOB-0026","title":"AI Engineer","required_skills":["python ","TensorFlow","NodeJS","Git"],"preferred_skills":["Project Management","Python","PostgreSQL"],"created_at":"2025-06-02T14:06:53Z"}
+{"job_id":"JOB-0027","title":"Business Intelligence Analyst","required_skills":["Git","Project Management","Node.js","Data Analysis"],"preferred_skills":["SQL","Excel"],"created_at":"2025-04-02T22:45:27Z"}
+{"job_id":"JOB-0028","title":"AI Engineer","required_skills":["PostgreSQL","Data Analysis","Node.js"],"preferred_skills":["python ","Power BI"],"created_at":"2025-04-19T05:08:40Z"}
+{"job_id":"JOB-0029","title":"Data Analyst","required_skills":["AWS","PostgreSQL","Machine Learning"],"preferred_skills":["Git"],"created_at":"2025-06-29T01:53:06Z"}
+{"job_id":"JOB-0030","title":"Full Stack Developer","required_skills":["Docker","Java","TensorFlow","SQL","python "],"preferred_skills":["Data Analysis","FastAPI"],"created_at":"2025-04-28T01:49:13Z"}
+{"job_id":"JOB-0031","title":"Backend Developer","required_skills":["Java","SQL"],"preferred_skills":["Project Management","Machine Learning","TensorFlow"],"created_at":"2025-06-18T20:02:30Z"}
+{"job_id":"JOB-0032","title":"Data Scientist","required_skills":["Data Analysis","Python","SQL","TensorFlow"],"preferred_skills":["Node.js","FastAPI","Excel"],"created_at":"2025-06-27T13:36:19Z"}
+{"job_id":"JOB-0033","title":"Frontend Developer","required_skills":["Project Management","SQL","AWS"],"preferred_skills":["Docker"],"created_at":"2025-03-15T22:00:44Z"}
+{"job_id":"JOB-0034","title":"Data Analyst","required_skills":["TensorFlow","Docker","Data Analysis","Machine Learning","Communication"],"preferred_skills":["Project Management","PostgreSQL","Power BI"],"created_at":"2025-06-05T21:23:47Z"}
+{"job_id":"JOB-0035","title":"Backend Developer","required_skills":["React","SQL","Docker","Project Management","Git"],"preferred_skills":["AWS"],"created_at":"2025-05-24T22:29:11Z"}
+{"job_id":"JOB-0036","title":"Backend Developer","required_skills":["Python","Machine Learning","TensorFlow"],"preferred_skills":["Excel","Docker","JavaScript"],"created_at":"2025-03-06T01:17:01Z"}
+{"job_id":"JOB-0037","title":"Data Scientist","required_skills":["AWS","Communication","PostgreSQL"],"preferred_skills":["Docker","Data Analysis"],"created_at":"2025-05-21T12:01:27Z"}
+{"job_id":"JOB-0038","title":"Business Intelligence Analyst","required_skills":["FastAPI","NodeJS","Docker","Communication","Node.js"],"preferred_skills":["React","Data Analysis","Java"],"created_at":"2025-05-05T15:02:55Z"}
+{"job_id":"JOB-0039","title":"Python Developer","required_skills":["Power BI","python "],"preferred_skills":["Java"],"created_at":"2025-03-22T01:53:13Z"}
+{"job_id":"JOB-0040","title":"Business Intelligence Analyst","required_skills":["PostgreSQL","Java","Node.js"],"preferred_skills":["Data Analysis"],"created_at":"2025-03-30T13:09:32Z"}
+{"job_id":"JOB-0041","title":"Python Developer","required_skills":["python ","Excel","Communication","Python"],"preferred_skills":["Power BI"],"created_at":"2025-01-04T05:56:58Z"}
+{"job_id":"JOB-0042","title":"Data Analyst","required_skills":["TensorFlow","Data Analysis","Python","Power BI"],"preferred_skills":["Excel","FastAPI","JavaScript"],"created_at":"2025-06-28T06:25:03Z"}
+{"job_id":"JOB-0043","title":"Full Stack Developer","required_skills":["Power BI","Node.js"],"preferred_skills":["PostgreSQL"],"created_at":"2025-04-13T05:27:45Z"}
+{"job_id":"JOB-0044","title":"Full Stack Developer","required_skills":["Docker","Machine Learning","AWS","Java"],"preferred_skills":["Power BI","Data Analysis"],"created_at":"2025-02-17T05:25:51Z"}
+{"job_id":"JOB-0045","title":"AI Engineer","required_skills":["Data Analysis","Java","python "],"preferred_skills":["Excel"],"created_at":"2025-03-15T05:44:15Z"}
+{"job_id":"JOB-0046","title":"Software Engineer","required_skills":["python ","Python","NodeJS","Java","Excel"],"preferred_skills":["FastAPI","TensorFlow"],"created_at":"2025-04-20T21:04:58Z"}
+{"job_id":"JOB-0047","title":"Full Stack Developer","required_skills":["Power BI","python "],"preferred_skills":["PostgreSQL"],"created_at":"2025-04-03T07:59:31Z"}
+{"job_id":"JOB-0048","title":"Python Developer","required_skills":["python ","Java","Machine Learning","Project Management"],"preferred_skills":["Git"],"created_at":"2025-02-10T05:25:36Z"}
+{"job_id":"JOB-0049","title":"Full Stack Developer","required_skills":["AWS","Java","Data Analysis"],"preferred_skills":["Machine Learning"],"created_at":"2025-06-12T01:45:12Z"}
+{"job_id":"JOB-0050","title":"Data Analyst","required_skills":["TensorFlow","React","AWS","Node.js","Java"],"preferred_skills":["Excel","PostgreSQL","Python"],"created_at":"2025-03-26T20:58:44Z"}
+{"job_id":"JOB-0051","title":"Data Scientist","required_skills":["Java","React","AWS"],"preferred_skills":["Python","Data Analysis"],"created_at":"2025-04-06T06:22:40Z"}
+{"job_id":"JOB-0052","title":"Data Analyst","required_skills":["Docker","TensorFlow","AWS"],"preferred_skills":["NodeJS","FastAPI"],"created_at":"2025-05-30T22:33:39Z"}
+{"job_id":"JOB-0053","title":"Machine Learning Engineer","required_skills":["PostgreSQL","Java","Communication","Machine Learning"],"preferred_skills":["Excel"],"created_at":"2025-05-24T15:02:36Z"}
+{"job_id":"JOB-0054","title":"Frontend Developer","required_skills":["React","Docker","JavaScript","Java","Python"],"preferred_skills":["AWS","Machine Learning"],"created_at":"2025-01-20T20:25:58Z"}
+{"job_id":"JOB-0055","title":"Data Analyst","required_skills":["Java","NodeJS","Git"],"preferred_skills":["Project Management","Power BI"],"created_at":"2025-01-06T02:23:21Z"}
+{"job_id":"JOB-0056","title":"AI Engineer","required_skills":["Docker","TensorFlow"],"preferred_skills":["React"],"created_at":"2025-01-03T09:30:41Z"}
+{"job_id":"JOB-0057","title":"Machine Learning Engineer","required_skills":["Git","AWS","Java","PostgreSQL"],"preferred_skills":["SQL","FastAPI","Machine Learning"],"created_at":"2025-01-27T23:02:29Z"}
+{"job_id":"JOB-0058","title":"AI Engineer","required_skills":["Data Analysis","Machine Learning","Excel","Node.js"],"preferred_skills":["SQL"],"created_at":"2025-02-23T14:04:31Z"}
+{"job_id":"JOB-0059","title":"Data Scientist","required_skills":["Data Analysis","Excel","Java","Docker","Machine Learning"],"preferred_skills":["Power BI"],"created_at":"2025-04-26T07:20:18Z"}
+{"job_id":"JOB-0060","title":"Software Engineer","required_skills":["FastAPI","JavaScript","Node.js"],"preferred_skills":["Python","Excel"],"created_at":"2025-06-13T10:12:09Z"}
